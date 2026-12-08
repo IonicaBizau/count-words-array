@@ -34,7 +34,8 @@ console.log(countWordsArray("Home, sweet, home!", true));
 
 ## :memo: Documentation
 
-### `countWordsArray(s, i)`
+### `countWordsArray(s, i)` <sup><small><kbd>function</kbd></small></sup>
+
 Get the word count as sorted array.
 
 #### Params
